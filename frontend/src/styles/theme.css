@@ -5,22 +5,22 @@
 
 :root {
   /* Color */
-  --color-bg: #ede6d6;
-  --color-bg-alt: #e3d9c3;
-  --color-card: #f7f2e7;
-  --color-ink: #2b2320;
-  --color-ink-soft: #5b4e42;
-  --color-ink-faint: #8a7c69;
-  --color-primary: #c17f2b;
-  --color-primary-dark: #9c6620;
-  --color-primary-tint: #f1ddb8;
-  --color-secondary: #4b5d3a;
-  --color-secondary-dark: #37452a;
-  --color-secondary-tint: #dbe3cf;
-  --color-accent: #a83e3e;
-  --color-accent-tint: #f0d7d3;
-  --color-line: #c9b896;
-  --color-line-soft: #ddd0b3;
+  --color-bg: #fbf8f3;
+  --color-bg-alt: #f1ebe0;
+  --color-card: #ffffff;
+  --color-ink: #1f2a2c;
+  --color-ink-soft: #4a5659;
+  --color-ink-faint: #6b777a;
+  --color-primary: #1f6f6b;
+  --color-primary-dark: #17544f;
+  --color-primary-tint: #d6ebe8;
+  --color-secondary: #c9532a;
+  --color-secondary-dark: #a54220;
+  --color-secondary-tint: #fbe0d4;
+  --color-accent: #b4372f;
+  --color-accent-tint: #f8dcd8;
+  --color-line: #d9cfc0;
+  --color-line-soft: #e9e1d4;
 
   /* Type */
   --font-display: 'Fraunces', Georgia, serif;
@@ -31,14 +31,14 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 18px;
-  --shadow-card: 0 2px 0 var(--color-line), 0 8px 24px -12px rgba(43, 35, 32, 0.35);
+  --shadow-card: 0 2px 0 var(--color-line), 0 8px 24px -12px rgba(31, 42, 44, 0.3);
 
   /* Bootstrap overrides */
   --bs-body-font-family: var(--font-body);
   --bs-body-color: var(--color-ink);
   --bs-body-bg: var(--color-bg);
   --bs-primary: var(--color-primary);
-  --bs-primary-rgb: 193, 127, 43;
+  --bs-primary-rgb: 31, 111, 107;
   --bs-secondary: var(--color-secondary);
   --bs-link-color: var(--color-primary-dark);
   --bs-link-hover-color: var(--color-accent);
