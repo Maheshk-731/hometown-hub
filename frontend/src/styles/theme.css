@@ -5,8 +5,8 @@
 
 :root {
   /* Color */
-  --color-bg: #fbf8f3;
-  --color-bg-alt: #f1ebe0;
+  --color-bg: #eef5f4;
+  --color-bg-alt: #e0ecea;
   --color-card: #ffffff;
   --color-ink: #1f2a2c;
   --color-ink-soft: #4a5659;
@@ -19,8 +19,8 @@
   --color-secondary-tint: #fbe0d4;
   --color-accent: #b4372f;
   --color-accent-tint: #f8dcd8;
-  --color-line: #d9cfc0;
-  --color-line-soft: #e9e1d4;
+  --color-line: #c9dad7;
+  --color-line-soft: #dce8e6;
 
   /* Type */
   --font-display: 'Fraunces', Georgia, serif;
@@ -49,6 +49,22 @@ body {
   background-color: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-body);
+}
+
+/* Faded hometown photo behind every page.
+   To use it: add your photo as  frontend/public/bg-home.jpg
+   Make it lighter/stronger by changing the 0.92 below (higher = fainter).
+   If the photo file is missing, the soft gradient shows instead. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(238, 245, 244, 0.92), rgba(238, 245, 244, 0.92)),
+    url('/bg-home.jpg') center / cover no-repeat,
+    linear-gradient(180deg, #dcecea 0%, #eef5f4 60%);
+  pointer-events: none;
 }
 
 h1, h2, h3, h4, h5, h6,
