@@ -61,7 +61,7 @@ body::before {
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(rgba(238, 245, 244, 0.92), rgba(238, 245, 244, 0.92)),
+    linear-gradient(rgba(238, 245, 244, 0.88), rgba(238, 245, 244, 0.88)),
     url('/bg-home.jpg') center / cover no-repeat,
     linear-gradient(180deg, #dcecea 0%, #eef5f4 60%);
   pointer-events: none;
