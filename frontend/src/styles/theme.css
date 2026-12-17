@@ -51,17 +51,18 @@ body {
   font-family: var(--font-body);
 }
 
-/* Faded hometown photo behind every page.
-   To use it: add your photo as  frontend/public/bg-home.jpg
-   Make it lighter/stronger by changing the 0.92 below (higher = fainter).
-   If the photo file is missing, the soft gradient shows instead. */
+/* Hometown photo behind every page, softly blurred.
+   Photo file: frontend/public/bg-home.jpg
+   Clearer photo = lower the 0.7 below. Fainter photo = raise it (max 1).
+   Less blur = lower the 4px. If the photo is missing, a soft gradient shows. */
 body::before {
   content: '';
   position: fixed;
-  inset: 0;
+  inset: -24px;
   z-index: -1;
+  filter: blur(4px);
   background:
-    linear-gradient(rgba(238, 245, 244, 0.92), rgba(238, 245, 244, 0.92)),
+    linear-gradient(rgba(238, 245, 244, 0.7), rgba(238, 245, 244, 0.7)),
     url('/bg-home.jpg') center / cover no-repeat,
     linear-gradient(180deg, #dcecea 0%, #eef5f4 60%);
   pointer-events: none;
@@ -162,7 +163,7 @@ select:focus-visible {
 }
 .postmark-label {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
