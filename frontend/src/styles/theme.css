@@ -9,7 +9,7 @@
   --color-bg-alt: #e0ecea;
   --color-card: #ffffff;
   --color-ink: #1f2a2c;
-  --color-ink-soft: #4a5659;
+  --color-ink-soft: #364246;
   --color-ink-faint: #6b777a;
   --color-primary: #1f6f6b;
   --color-primary-dark: #17544f;
@@ -60,9 +60,9 @@ body::before {
   position: fixed;
   inset: -24px;
   z-index: -1;
-  filter: blur(4px);
+  filter: blur(3px);
   background:
-    linear-gradient(rgba(238, 245, 244, 0.7), rgba(238, 245, 244, 0.7)),
+    linear-gradient(rgba(238, 245, 244, 0.56), rgba(238, 245, 244, 0.56)),
     url('/bg-home.jpg') center / cover no-repeat,
     linear-gradient(180deg, #dcecea 0%, #eef5f4 60%);
   pointer-events: none;
